@@ -1,0 +1,7 @@
+﻿metric,paper_value,observed_active_recipe,matches
+total_rules,17,17,True
+satisfiable_rules,17,17,True
+exact_readsets,17,17,True
+one_way_implication_pairs,2,2,True
+equivalent_pairs,0,0,True
+exclusive_pairs,10,10,True

@@ -1,0 +1,116 @@
+{
+  "boundary_records": 358,
+  "baseline_alert_instances": 241,
+  "workers": 2,
+  "elapsed_s": 294.18,
+  "summary": [
+    {
+      "operator": "ADDF",
+      "mutants": 17,
+      "D1": 17,
+      "D2": 0,
+      "D3": 0,
+      "D1_or_D2": 17,
+      "any": 17,
+      "errors": 0,
+      "mean_analyzer_s": 3.567966
+    },
+    {
+      "operator": "BOOL",
+      "mutants": 14,
+      "D1": 0,
+      "D2": 11,
+      "D3": 14,
+      "D1_or_D2": 11,
+      "any": 14,
+      "errors": 0,
+      "mean_analyzer_s": 3.087213
+    },
+    {
+      "operator": "CONST",
+      "mutants": 20,
+      "D1": 0,
+      "D2": 0,
+      "D3": 20,
+      "D1_or_D2": 0,
+      "any": 20,
+      "errors": 0,
+      "mean_analyzer_s": 3.190067
+    },
+    {
+      "operator": "DROPF",
+      "mutants": 26,
+      "D1": 26,
+      "D2": 0,
+      "D3": 0,
+      "D1_or_D2": 26,
+      "any": 26,
+      "errors": 0,
+      "mean_analyzer_s": 3.685225
+    },
+    {
+      "operator": "DUP",
+      "mutants": 17,
+      "D1": 0,
+      "D2": 17,
+      "D3": 0,
+      "D1_or_D2": 17,
+      "any": 17,
+      "errors": 0,
+      "mean_analyzer_s": 4.458164
+    },
+    {
+      "operator": "FLIP",
+      "mutants": 10,
+      "D1": 0,
+      "D2": 10,
+      "D3": 10,
+      "D1_or_D2": 10,
+      "any": 10,
+      "errors": 0,
+      "mean_analyzer_s": 3.058394
+    },
+    {
+      "operator": "NEG",
+      "mutants": 1,
+      "D1": 0,
+      "D2": 0,
+      "D3": 1,
+      "D1_or_D2": 0,
+      "any": 1,
+      "errors": 0,
+      "mean_analyzer_s": 2.805332
+    },
+    {
+      "operator": "SHIFT",
+      "mutants": 39,
+      "D1": 39,
+      "D2": 36,
+      "D3": 39,
+      "D1_or_D2": 39,
+      "any": 39,
+      "errors": 0,
+      "mean_analyzer_s": 3.27075
+    },
+    {
+      "operator": "TOTAL",
+      "mutants": 144,
+      "D1": 82,
+      "D2": 74,
+      "D3": 84,
+      "D1_or_D2": 120,
+      "any": 144,
+      "errors": 0,
+      "mean_analyzer_s": 3.473826
+    }
+  ],
+  "paper_reference_totals": {
+    "mutants": 144,
+    "D1": 82,
+    "D2": 102,
+    "D3": 84,
+    "D1_or_D2": 120,
+    "any": 144
+  },
+  "interpretation": "Paper totals are a reference, not enforced expectations: the active recipe uses supplied syntactic read-sets for locality, explicit catalog domains, and its own report semantics. D2 is 74 versus 102 in the paper because DROPF does not change structural relations when locality varies on syntactic_field, and three SHIFT mutants do not change D2 signature. D1 and D3 detect these cases; all 144 mutants are detected by the union."
+}

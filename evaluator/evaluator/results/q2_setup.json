@@ -1,0 +1,18 @@
+{
+  "mutants": 144,
+  "boundary_records": 358,
+  "baseline_alert_instances": 241,
+  "workers": 2,
+  "seed_for_ADDF": 2026,
+  "operators": {
+    "ADDF": 17,
+    "BOOL": 14,
+    "CONST": 20,
+    "DROPF": 26,
+    "DUP": 17,
+    "FLIP": 10,
+    "NEG": 1,
+    "SHIFT": 39
+  },
+  "adaptation": "The paper's flat patient/14 catalog mutants are applied to the active recipe's catalog program; alert/read-set facts remain in Input and syntactic_field facts are regenerated from each mutated ASP program."
+}

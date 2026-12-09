@@ -1,0 +1,5 @@
+﻿rules,domain_values,analysis_questions,satisfiable,exact_readsets,one_way_implication_pairs,equivalent_pairs,exclusive_pairs,graph_nodes,graph_edges,optimal_witnesses,ground_wall_s,solve_wall_s,total_wall_s,ground_atoms,ground_rules,optimality_proven,result
+5,15,40,5,5,10,0,0,5,4,30,0.009954,0.002834,0.012788,3214,4322,True,SAT
+10,30,155,10,10,45,0,0,10,9,110,0.051718,0.043802,0.09552,28869,42507,True,SAT
+20,60,610,20,20,190,0,0,20,19,420,0.544657,1.326675,1.871331,152989,532952,True,SAT
+30,90,1365,30,30,435,0,0,30,29,930,2.815802,14.346928,17.16273,459989,2489872,True,SAT

@@ -1,0 +1,13 @@
+{
+  "captured_at_utc": "2026-12-07T11:44:21.203600+00:00",
+  "recipe_source": "ASP Chef MCP active recipe snapshot",
+  "recipe_ingredient_count": 22,
+  "catalog_revision": "radioamica-v1",
+  "files_sha256": {
+    "catalog.lp": "cd2ec1eb6a7d95a45da7e05fb708b746795b7af5b21472f840a0148396a43f66",
+    "input.lp": "4b9f04a826f6fa12f8b792236474aca462be8f2de9bfa5ef67107aef9e2e2f67",
+    "analysis.lp": "8121895428c9146b2970e00642d62e2954ccbd904aa2f805c9a4c61e80387c2e"
+  },
+  "python": "3.13.5",
+  "clingo": "5.8.0"
+}

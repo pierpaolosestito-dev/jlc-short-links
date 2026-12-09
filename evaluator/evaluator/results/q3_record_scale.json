@@ -1,0 +1,78 @@
+{
+  "experiment": "applicazione delle regole del catalogo a record sintetici",
+  "value_ranges": {
+    "eta": "0..100; 2% outlier [-5,130]",
+    "diffusione": "-10..10; 10% outlier [-15,15]",
+    "perfusione": "-100..100; 10% outlier [-150,150]",
+    "booleans": "probabilità fissate nel generatore in evaluate.py",
+    "sede_istologia": "estratti dalle categorie del catalogo RADIOAMICA"
+  },
+  "scope": "Misura le regole ASP attive applicate a record sintetici tramite il costruttore patient/14 della recipe. Include solo l'esecuzione degli alert; non misura l'analisi del catalogo, il browser ASP Chef o statistiche downstream.",
+  "sizes": [
+    {
+      "records": 100,
+      "alert_rules": 17,
+      "alerts": 204,
+      "asp_input_bytes": 43240,
+      "ground_wall_s": 0.003226,
+      "solve_wall_s": 0.000392,
+      "total_wall_s": 0.003618,
+      "ground_atoms": 1911,
+      "ground_rules": 1911,
+      "result": "SAT",
+      "seed": 100
+    },
+    {
+      "records": 1000,
+      "alert_rules": 17,
+      "alerts": 2111,
+      "asp_input_bytes": 432531,
+      "ground_wall_s": 0.015996,
+      "solve_wall_s": 0.003072,
+      "total_wall_s": 0.019068,
+      "ground_atoms": 18218,
+      "ground_rules": 18218,
+      "result": "SAT",
+      "seed": 1000
+    },
+    {
+      "records": 10000,
+      "alert_rules": 17,
+      "alerts": 21074,
+      "asp_input_bytes": 4322864,
+      "ground_wall_s": 0.164358,
+      "solve_wall_s": 0.031126,
+      "total_wall_s": 0.195484,
+      "ground_atoms": 181181,
+      "ground_rules": 181181,
+      "result": "SAT",
+      "seed": 10000
+    },
+    {
+      "records": 30000,
+      "alert_rules": 17,
+      "alerts": 62960,
+      "asp_input_bytes": 12970415,
+      "ground_wall_s": 0.898219,
+      "solve_wall_s": 0.167304,
+      "total_wall_s": 1.065523,
+      "ground_atoms": 543067,
+      "ground_rules": 543067,
+      "result": "SAT",
+      "seed": 30000
+    },
+    {
+      "records": 100000,
+      "alert_rules": 17,
+      "alerts": 210312,
+      "asp_input_bytes": 43227202,
+      "ground_wall_s": 2.190696,
+      "solve_wall_s": 0.33696,
+      "total_wall_s": 2.527656,
+      "ground_atoms": 1810419,
+      "ground_rules": 1810419,
+      "result": "SAT",
+      "seed": 100000
+    }
+  ]
+}

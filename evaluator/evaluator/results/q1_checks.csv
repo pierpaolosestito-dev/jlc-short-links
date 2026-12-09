@@ -1,0 +1,6 @@
+﻿check,status
+program_revision,matched
+syntax_attestation,current
+metadata_consistency,satisfied
+analysis_readiness,ready
+readset_soundness,computed_satisfied
